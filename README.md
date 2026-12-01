@@ -73,37 +73,39 @@ guilherme@galarca:~$ cat sobre.md
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/guilhermemcr1/BuildBass">🔊 BuildBass</a></h3>
+      <img src="./assets/stack-buildbass.svg" height="26" alt="React · TypeScript · Laravel · Tailwind"/>
+      <br/><br/>
       Simulador web de caixas acústicas: parâmetros Thiele-Small, curvas de resposta, plano de corte e leitura de manual por IA.
       <br/><br/>
-      <sub><code>React 19</code> · <code>TypeScript</code> · <code>Laravel</code> · <code>Tailwind</code></sub>
-      <br/>
       <a href="https://buildbass.galarca.dev"><b>▶ Demo online</b></a> · <a href="https://github.com/guilhermemcr1/BuildBass">Código</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/guilhermemcr1/HomeAlias">🏠 HomeAlias</a></h3>
+      <img src="./assets/stack-homealias.svg" height="26" alt="Go · Vue · MariaDB · Docker"/>
+      <br/><br/>
       DDNS self-hosted sobre a Cloudflare: painel web em pt-BR, tokens por host, clientes prontos (Linux, Docker, Windows, roteador) e alertas.
       <br/><br/>
-      <sub><code>Go</code> · <code>Vue</code> · <code>MariaDB</code> · <code>Docker</code></sub>
-      <br/>
       <a href="https://github.com/guilhermemcr1/HomeAlias"><b>▶ Ver projeto</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/guilhermemcr1/wifi-manager">📶 wifi-manager</a> <sub>(em desenvolvimento)</sub></h3>
+      <h3><a href="https://github.com/guilhermemcr1/wifi-manager">📶 wifi-manager</a></h3>
+      <img src="./assets/stack-wifi.svg" height="26" alt="Em desenvolvimento"/>
+      <br/><br/>
       Sistema gestor de hotspots Wi-Fi. Meu projeto atual.
       <br/><br/>
       <a href="https://github.com/guilhermemcr1/wifi-manager"><b>▶ Ver projeto</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>💳 Integrações financeiras</h3>
+      <img src="./assets/stack-financeiro.svg" height="26" alt="PHP · APIs bancárias · Webhooks"/>
+      <br/><br/>
       <a href="https://github.com/guilhermemcr1/unicred-php-sdk">unicred-php-sdk</a>: SDK leve para emissão e recebimento de títulos da Unicred.
       <br/>
       <a href="https://github.com/guilhermemcr1/asaas-payment-library">asaas-payment-library</a>: biblioteca para pagamentos via Asaas.
       <br/>
       <a href="https://github.com/guilhermemcr1/ubiquiti-telegram-webhook">ubiquiti-telegram-webhook</a>: alertas de rede da Ubiquiti no Telegram.
-      <br/><br/>
-      <sub><code>PHP</code></sub>
     </td>
   </tr>
 </table>
@@ -113,13 +115,28 @@ guilherme@galarca:~$ cat sobre.md
 <!-- ============ COMO EU TRABALHO ============ -->
 ## `> como eu trabalho`
 
-```diff
-+ Projetos entregues com documentação, README claro e licença definida
-+ Código de integração desenhado para ser simples de manipular (SDKs leves)
-+ Self-hosted e containerizado quando faz sentido: Docker, Nginx, Cloudflare
-+ Interfaces em pt-BR com tema claro/escuro, pensadas para quem usa de verdade
-+ Visão de infraestrutura: monitoramento, alertas e rede fazem parte do produto
-```
+<table>
+  <tr>
+    <td width="30%"><b>Ponta a ponta</b></td>
+    <td>Acompanho a entrega da modelagem dos dados ao deploy. A experiência com redes e servidores me ajuda a antecipar problemas de produção ainda no desenvolvimento.</td>
+  </tr>
+  <tr>
+    <td><b>Integrações confiáveis</b></td>
+    <td>Integro APIs financeiras (cobrança, boletos e pagamentos) com tratamento de erros, validação de dados e interfaces simples para quem vai consumir o código.</td>
+  </tr>
+  <tr>
+    <td><b>Código legível</b></td>
+    <td>Prefiro soluções diretas e bem organizadas a abstrações desnecessárias. Código claro é mais fácil de revisar, testar e manter.</td>
+  </tr>
+  <tr>
+    <td><b>Documentação</b></td>
+    <td>Todo projeto sai com README objetivo, instruções de instalação e licença definida, para que outra pessoa consiga rodar e evoluir sem depender de mim.</td>
+  </tr>
+  <tr>
+    <td><b>Operação</b></td>
+    <td>Ambientes containerizados, monitoramento e alertas fazem parte da entrega, não são uma etapa posterior.</td>
+  </tr>
+</table>
 
 <br/>
 
